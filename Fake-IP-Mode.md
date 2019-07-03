@@ -4,10 +4,9 @@
 2. 在Clash 设置 -> 启用DNS转发
 
 3. Config.yaml dns
-
+```
 dns:
  enable: true
- # ipv6: false
  listen: 0.0.0.0:5353
  enhanced-mode: fake-ip
  fake-ip-range: 198.18.0.1/16
@@ -17,7 +16,7 @@ dns:
   - 114.114.114.114
   - 114.114.115.115    
   - tls://dns.rubyfish.cn:853
-  - https://1.1.1.1/dns-query
+  - https://1.1.1.1/dns-query 
  fallback: 
   - tls://1.1.1.1:853
-
+```

@@ -1,18 +1,27 @@
 
 1. 不要改你的设备的网络设置，将网关设置或者DNS
 
-2. 在Clash 设置 -> 启用DNS转发
-
-3. Config.yaml dns
+2. Config.yaml dns
 ```
+#experimental:
+#  ignore-resolve-fail: true
+
+#local SOCKS5/HTTP(S) server
+#authentication:
+# - "user1:pass1"
+# - "user2:pass2"
+
 dns:
  enable: true
- listen: 0.0.0.0:5353
+ # ipv6: false
+ listen: 0.0.0.0:5300
  enhanced-mode: fake-ip
- fake-ip-range: 198.18.0.1/16
+ #fake-ip-range: 198.18.0.1/16
  nameserver: 
   - 101.132.183.99
   - 119.29.29.29 
   - 114.114.114.114
-  - 114.114.115.115
+  - 114.114.115.115    
+  - tls://dns.rubyfish.cn:853
+  - https://1.1.1.1/dns-query
 ```

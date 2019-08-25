@@ -1,4 +1,4 @@
-NB: Settings->Access Control fake-ip 不支持不走代理, redir-host 可以了.
+NB: 设置->访问控制 fake-ip 不支持不走代理, redir-host 可以了.
  fake-ip 你也可以在config.yaml的rule加 - SRC-IP-CIDR,192.168.1.201/32,DIRECT 不走代理
 
 1. 不要改你的设备的网络设置，将网关设置或者DNS

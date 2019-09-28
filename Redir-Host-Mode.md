@@ -8,7 +8,6 @@
 
 dns:
  enable: true
- # ipv6: false
  listen: 0.0.0.0:5300
  enhanced-mode: redir-host
  nameserver: 

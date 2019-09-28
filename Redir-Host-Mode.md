@@ -11,7 +11,6 @@ dns:
  # ipv6: false
  listen: 0.0.0.0:5300
  enhanced-mode: redir-host
- #fake-ip-range: 198.18.0.1/16
  nameserver: 
   - 101.132.183.99
   - 119.29.29.29 

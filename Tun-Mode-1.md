@@ -1,6 +1,7 @@
 ```
 tun:
  enable: true
+
 dns:
  enable: true
  listen: 0.0.0.0:5300

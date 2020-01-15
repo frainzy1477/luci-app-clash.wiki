@@ -16,11 +16,7 @@ experimental:
 dns:
  enable: true
  listen: 0.0.0.0:5300
- enhanced-mode: fake-ip
- fake-ip-range: 198.18.0.1/16
- # fake-ip-filter: # fake ip white domain
- #   - *.lan
- #   - localhost.ptlogin2.qq.com
+ enhanced-mode: redir-host
  nameserver:  
   - 114.114.114.114    
   - tls://118.89.110.78:853

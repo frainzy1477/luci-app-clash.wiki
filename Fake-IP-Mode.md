@@ -8,17 +8,26 @@ NB: 设置->访问控制 fake-ip 不支持不走代理, redir-host 可以了.
 3. Config.yaml dns
 ```
 
+experimental:
+  ignore-resolve-fail: true
+#authentication:
+# - "user1:pass1"
+# hosts:
+#   '*.clash.dev': 127.0.0.1
+#   'alpha.clash.dev': '::1'
 dns:
  enable: true
- # ipv6: false
  listen: 0.0.0.0:5300
  enhanced-mode: fake-ip
- nameserver: 
-  - 101.132.183.99
-  - 8.8.8.8
-  - 119.29.29.29 
-  - 114.114.114.114
-  - 114.114.115.115    
-  - tls://dns.rubyfish.cn:853
-  - https://1.1.1.1/dns-query
+ fake-ip-range: 198.18.0.1/16
+ # fake-ip-filter: # fake ip white domain
+ #   - *.lan
+ #   - localhost.ptlogin2.qq.com
+ nameserver:  
+  - 114.114.114.114    
+  - tls://118.89.110.78:853
+  - tls://47.96.179.163:853
+  - udp://8.8.8.8:53
+  - udp://8.8.4.4:53
+  - tcp://1.1.1.1
 ```
